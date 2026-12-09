@@ -69,6 +69,16 @@
       "first_seen": "2026-12-02T04:21:20.665019+00:00",
       "stage": "award",
       "title": "Air Source Heat Pump Project Equipment"
+    },
+    "ocds-h6vhtk-07ce05": {
+      "first_seen": "2026-12-09T22:23:19.824407+00:00",
+      "stage": "award",
+      "title": "MEP Services"
+    },
+    "ocds-h6vhtk-07ce87": {
+      "first_seen": "2026-12-09T22:23:19.824407+00:00",
+      "stage": "award",
+      "title": "Construction and MEP Monitoring"
     }
   }
 }
